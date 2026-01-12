@@ -18,6 +18,9 @@ offset_right = -5.0
 offset_bottom = -42.0
 grow_horizontal = 0
 grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 10.89
 theme = ExtResource("1_0wul1")
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PanelContainer"]
@@ -41,5 +44,5 @@ layout_mode = 2
 follow_focus = true
 horizontal_scroll_mode = 0
 
-[node name="BoxContainer" type="BoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/GridContainer/ScrollContainer"]
+[node name="BoxContainer" type="VBoxContainer" parent="CanvasLayer/PanelContainer/MarginContainer/GridContainer/ScrollContainer"]
 layout_mode = 2

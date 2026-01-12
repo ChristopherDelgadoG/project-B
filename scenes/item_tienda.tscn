@@ -20,28 +20,26 @@ expand_margin_left = 6.0
 expand_margin_right = 6.0
 expand_margin_bottom = 6.0
 
-[node name="item_tienda" type="Node2D" node_paths=PackedStringArray("icon", "desc", "cost")]
-script = ExtResource("1_dcu48")
-icon = NodePath("Item/HBoxContainer/icon")
-desc = NodePath("Item/HBoxContainer/desc")
-cost = NodePath("Item/HBoxContainer/cost")
-
-[node name="Item" type="PanelContainer" parent="."]
+[node name="Item" type="PanelContainer" node_paths=PackedStringArray("icon", "desc", "cost")]
 theme_override_styles/panel = SubResource("StyleBoxFlat_dcu48")
+script = ExtResource("1_dcu48")
+icon = NodePath("HBoxContainer/icon")
+desc = NodePath("HBoxContainer/desc")
+cost = NodePath("HBoxContainer/cost")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Item"]
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 2
 theme_override_constants/separation = 10
 alignment = 1
 
-[node name="icon" type="TextureRect" parent="Item/HBoxContainer"]
+[node name="icon" type="TextureRect" parent="HBoxContainer"]
 layout_mode = 2
 texture = ExtResource("1_3sgkg")
 
-[node name="desc" type="Label" parent="Item/HBoxContainer"]
+[node name="desc" type="Label" parent="HBoxContainer"]
 layout_mode = 2
 text = "Balas electricas"
 
-[node name="cost" type="Label" parent="Item/HBoxContainer"]
+[node name="cost" type="Label" parent="HBoxContainer"]
 layout_mode = 2
 text = "$100"
